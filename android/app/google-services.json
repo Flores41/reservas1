@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "615038202270",
+    "project_id": "reservas-d8a6e",
+    "storage_bucket": "reservas-d8a6e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:615038202270:android:ded41447c9cb5e1d64a68f",
+        "android_client_info": {
+          "package_name": "com.example.reservas"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCtLGwkTTKSbhRJ1Qh_ZCG4cN_iUaOwLMA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
